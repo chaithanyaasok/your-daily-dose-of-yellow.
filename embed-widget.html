@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Daily Dose of Yellow</title>
+<style>
+:root{--yellow:#ffda4f;--ink:#382e50;--paper:#fffdf8;--pink:#ffb3c5;--line:#eee3f3}
+*{box-sizing:border-box}body{margin:0;background:transparent;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}
+.dose{position:relative;overflow:hidden;max-width:520px;margin:auto;background:linear-gradient(145deg,#fff2a8,#ffd9e3 58%,#dcd3ff);border:3px solid #fff;border-radius:28px;padding:23px;text-align:center;box-shadow:0 14px 32px #59466b22}
+.dose:before,.dose:after{content:"✿";position:absolute;color:#fff9;font-size:48px}.dose:before{top:5px;left:12px}.dose:after{right:15px;bottom:5px}
+.kicker{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#745b86;font-weight:800}h1{font:600 30px Georgia,serif;color:#51396e;margin:10px 0}p{font-size:13px;color:#71677f;line-height:1.5}
+.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:left;margin:18px 0}label{font-size:11px;color:#625875;font-weight:750}select{width:100%;margin-top:5px;border:2px solid #fff;border-radius:13px;background:#fff;padding:10px;color:var(--ink);font:inherit}
+.wheel-wrap{position:relative;width:176px;height:176px;margin:14px auto}.wheel-disc{width:100%;height:100%;border-radius:50%;border:7px solid white;background:conic-gradient(#ff9eb5 0 45deg,#ffd84d 45deg 90deg,#9ee6c4 90deg 135deg,#9edcff 135deg 180deg,#b9a4ff 180deg 225deg,#ffc99c 225deg 270deg,#ff806d 270deg 315deg,#f5d9ff 315deg);box-shadow:0 7px 18px #59466b30;transition:transform 3.6s cubic-bezier(.12,.72,.12,1)}.wheel-disc:after{content:"";position:absolute;inset:40%;border-radius:50%;background:white;border:4px solid #fff2b0}.pointer{position:absolute;z-index:2;left:50%;top:-8px;transform:translateX(-50%);border-left:13px solid transparent;border-right:13px solid transparent;border-top:27px solid #573b70}.result{background:linear-gradient(135deg,#fff,#fff8df);border:2px dashed #ffb1c3;border-radius:20px;padding:20px;margin:14px 0;min-height:130px;display:flex;flex-direction:column;justify-content:center}.idea{font:600 23px Georgia,serif;line-height:1.25;margin:8px 0;color:#563d70}.meta{font-size:11px;color:#766b85}
+button{border:2px solid #fff;border-radius:999px;padding:12px 19px;background:#ffda4f;font-weight:850;color:var(--ink);cursor:pointer;box-shadow:0 5px 12px #56446b18}.small{font-size:11px;color:#776b84;margin-top:14px}
+@media(max-width:400px){.filters{grid-template-columns:1fr}.dose{padding:17px}}
+</style>
+</head>
+<body>
+<div class="dose">
+  <div class="kicker">A little joy, every single day</div>
+  <h1>Your Daily Dose of Yellow ☀</h1>
+  <p>Need a tiny idea to brighten your day? Pick your time, energy and budget.</p>
+  <div class="filters">
+    <label>Time<select id="time"><option value="5">5 minutes</option><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option></select></label>
+    <label>Energy<select id="energy"><option value="Any">Any</option><option>Low</option><option>Medium</option><option>High</option></select></label>
+    <label>Budget<select id="budget"><option>Free</option><option>Under ₹100</option><option>Under ₹500</option><option>Flexible</option></select></label>
+  </div>
+  <div class="wheel-wrap"><div class="pointer"></div><div class="wheel-disc" id="miniWheel"></div></div><div class="result"><div class="kicker">Your little dose</div><div class="idea" id="idea">Ready for a little sunshine?</div><div class="meta" id="meta">Tap below to find an activity.</div></div>
+  <button id="miniSpin" onclick="pick()">🎡 Spin for a little joy</button> <button id="miniSound" style="background:#ffdce5" onclick="toggleMiniSound()">🔊 Sound on</button>
+  <div class="small">A tiny reminder from Yellow Notes: your joy matters, too.</div>
+</div>
+<script>
+const ideas=[
+["Read one page of a book",5,"Free","Low"],["Write three lines about today",5,"Free","Low"],["Listen to a new song",5,"Free","Low"],["Draw a tiny flower",15,"Free","Low"],["Take five interesting photographs",15,"Free","Medium"],["Make a mini scrapbook page",30,"Free","Medium"],["Learn the chorus of a new song",15,"Free","Medium"],["Dance to three favourite songs",15,"Free","High"],["Paint a postcard",30,"Free","Medium"],["Edit a 30-second vlog",30,"Free","Medium"],["Try a new breakfast recipe",30,"Under ₹100","Medium"],["Make a handmade bookmark",30,"Free","Medium"],["Take a neighbourhood walk",15,"Free","Low"],["Visit a nearby beach",60,"Under ₹100","Medium"],["Go on a solo tea or coffee date",60,"Under ₹100","Medium"],["Make a tiny watercolor flower",30,"Free","Medium"],["Write a letter to your future self",15,"Free","Low"],["Create a playlist for a rainy day",15,"Free","Low"],["Try a beginner dance tutorial",30,"Free","High"],["Make a little picnic at home",60,"Under ₹100","Medium"],["Visit a new bookshop",60,"Under ₹100","Medium"],["Make a photo story with five frames",30,"Free","Medium"],["Watch a short astronomy lesson",15,"Free","Low"],["Bake a small batch of cookies",60,"Under ₹100","Medium"],["Arrange flowers in a jar",15,"Under ₹100","Low"],["Watch the sunset without your phone",15,"Free","Low"],["Make a handmade greeting card",30,"Free","Medium"],["Explore a street you've never walked down",60,"Free","Medium"],["Write a six-word story",5,"Free","Low"],["Create a cosy reading corner",15,"Free","Low"]
+];
+let miniSoundOn=true,miniCtx=null,miniAngle=0,miniBusy=false;
+function miniTone(freq=650,duration=.045){if(!miniSoundOn)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;if(!miniCtx)miniCtx=new AC();if(miniCtx.state==='suspended')miniCtx.resume();const o=miniCtx.createOscillator(),g=miniCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.03,miniCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,miniCtx.currentTime+duration);o.connect(g);g.connect(miniCtx.destination);o.start();o.stop(miniCtx.currentTime+duration)}
+function toggleMiniSound(){miniSoundOn=!miniSoundOn;document.getElementById('miniSound').textContent=miniSoundOn?'🔊 Sound on':'🔇 Sound off';if(miniSoundOn)miniTone(880,.1)}
+function pick(){
+ if(miniBusy)return;
+ const t=+document.getElementById('time').value,e=document.getElementById('energy').value,b=document.getElementById('budget').value;
+ const pool=ideas.filter(x=>x[1]<=t&&(e==="Any"||x[3]===e)&&(b==="Flexible"||(b==="Free"?x[2]==="Free":b==="Under ₹100"?["Free","Under ₹100"].includes(x[2]):["Free","Under ₹100","Under ₹500"].includes(x[2]))));
+ const item=pool[Math.floor(Math.random()*pool.length)];
+ miniBusy=true;document.getElementById('miniSpin').disabled=true;document.getElementById('miniSpin').textContent='✨ Spinning…';document.getElementById('idea').textContent='Finding your little joy…';
+ miniAngle+=1440+Math.floor(Math.random()*720);document.getElementById('miniWheel').style.transform=`rotate(${miniAngle}deg)`;let ticks=0;const timer=setInterval(()=>miniTone(520+(ticks++%3)*130),110);
+ setTimeout(()=>{clearInterval(timer);document.getElementById('idea').textContent=item?item[0]:"No match yet — try more time or a different filter.";document.getElementById('meta').textContent=item?`${item[1]} minutes · ${item[2]} · ${item[3]} energy`:"There are more little joys waiting!";miniTone(880,.12);setTimeout(()=>miniTone(1175,.16),100);miniBusy=false;document.getElementById('miniSpin').disabled=false;document.getElementById('miniSpin').textContent='🎡 Spin again';},3650);
+}
+</script>
+</body></html>

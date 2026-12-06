@@ -1,0 +1,4637 @@
+[
+  {
+    "id": 1,
+    "category": "Art & Painting",
+    "title": "Paint a tiny watercolor flower",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 2,
+    "category": "Art & Painting",
+    "title": "Paint the view from your window",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 3,
+    "category": "Art & Painting",
+    "title": "Make a colour-only abstract painting",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 4,
+    "category": "Art & Painting",
+    "title": "Draw your favourite mug",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 5,
+    "category": "Art & Painting",
+    "title": "Paint a postcard for someone",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 6,
+    "category": "Art & Painting",
+    "title": "Try a 5-minute blind contour drawing",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 7,
+    "category": "Art & Painting",
+    "title": "Make a mini landscape in three colours",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 8,
+    "category": "Art & Painting",
+    "title": "Paint a sunset gradient",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 9,
+    "category": "Art & Painting",
+    "title": "Sketch a plant in your home",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 10,
+    "category": "Art & Painting",
+    "title": "Draw your own self-portrait",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 11,
+    "category": "Art & Painting",
+    "title": "Try gouache or poster colours",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 12,
+    "category": "Art & Painting",
+    "title": "Make a painting inspired by a song",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 13,
+    "category": "Art & Painting",
+    "title": "Draw a page of tiny everyday objects",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 14,
+    "category": "Art & Painting",
+    "title": "Paint a rainy-day scene",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 15,
+    "category": "Art & Painting",
+    "title": "Create a pattern from leaves",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 16,
+    "category": "Art & Painting",
+    "title": "Try watercolour lettering",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 17,
+    "category": "Art & Painting",
+    "title": "Make a one-line drawing",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 18,
+    "category": "Art & Painting",
+    "title": "Paint a memory from childhood",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 19,
+    "category": "Art & Painting",
+    "title": "Draw a building you love",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 20,
+    "category": "Art & Painting",
+    "title": "Create a monochrome artwork",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 21,
+    "category": "Art & Painting",
+    "title": "Try a new brush technique",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 22,
+    "category": "Art & Painting",
+    "title": "Make a tiny food illustration",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 23,
+    "category": "Art & Painting",
+    "title": "Draw your dream room",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 24,
+    "category": "Art & Painting",
+    "title": "Paint a flower from a reference photo",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 25,
+    "category": "Art & Painting",
+    "title": "Create an art piece using only dots",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 26,
+    "category": "Art & Painting",
+    "title": "Make a bookmark illustration",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 27,
+    "category": "Art & Painting",
+    "title": "Draw a little comic strip",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 28,
+    "category": "Art & Painting",
+    "title": "Paint a night sky",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 29,
+    "category": "Art & Painting",
+    "title": "Try colour mixing and name your shades",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 30,
+    "category": "Art & Painting",
+    "title": "Make a paper collage portrait",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 31,
+    "category": "Art & Painting",
+    "title": "Sketch at a cafe or park",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 32,
+    "category": "Art & Painting",
+    "title": "Draw your favourite fictional character",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 33,
+    "category": "Art & Painting",
+    "title": "Paint a tiny series of three fruits",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 34,
+    "category": "Art & Painting",
+    "title": "Create an artwork with your non-dominant hand",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 35,
+    "category": "Art & Painting",
+    "title": "Make an illustrated quote card",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 36,
+    "category": "Art & Painting",
+    "title": "Recreate an old artwork in your own style",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 37,
+    "category": "Art & Painting",
+    "title": "Draw something you can hear",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 38,
+    "category": "Crafts & Making",
+    "title": "Make a handmade bookmark",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 39,
+    "category": "Crafts & Making",
+    "title": "Create a pressed-flower card",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 40,
+    "category": "Crafts & Making",
+    "title": "Fold an origami crane",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 41,
+    "category": "Crafts & Making",
+    "title": "Make a paper flower",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 42,
+    "category": "Crafts & Making",
+    "title": "Decorate a jar with paint",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 43,
+    "category": "Crafts & Making",
+    "title": "Make a beaded keychain",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 44,
+    "category": "Crafts & Making",
+    "title": "Create a tiny clay charm",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 45,
+    "category": "Crafts & Making",
+    "title": "Try simple embroidery on scrap fabric",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 46,
+    "category": "Crafts & Making",
+    "title": "Make a friendship bracelet",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 47,
+    "category": "Crafts & Making",
+    "title": "Create a handmade envelope",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 48,
+    "category": "Crafts & Making",
+    "title": "Turn a cereal box into a desk organiser",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 49,
+    "category": "Crafts & Making",
+    "title": "Make a collage from old magazines",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 50,
+    "category": "Crafts & Making",
+    "title": "Decorate a plain tote bag",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 51,
+    "category": "Crafts & Making",
+    "title": "Make a mini paper garland",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 52,
+    "category": "Crafts & Making",
+    "title": "Create a personalised gift tag",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 53,
+    "category": "Crafts & Making",
+    "title": "Try paper quilling",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 54,
+    "category": "Crafts & Making",
+    "title": "Make a ribbon bow accessory",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 55,
+    "category": "Crafts & Making",
+    "title": "Create a pressed-leaf bookmark",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 56,
+    "category": "Crafts & Making",
+    "title": "Make a tiny felt ornament",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 57,
+    "category": "Crafts & Making",
+    "title": "Decorate a photo frame",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 58,
+    "category": "Crafts & Making",
+    "title": "Make a no-sew fabric pouch",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 59,
+    "category": "Crafts & Making",
+    "title": "Create a handmade greeting card",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 60,
+    "category": "Crafts & Making",
+    "title": "Try block printing with household objects",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 61,
+    "category": "Crafts & Making",
+    "title": "Make a mini zine",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 62,
+    "category": "Crafts & Making",
+    "title": "Create a paper mobile",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 63,
+    "category": "Crafts & Making",
+    "title": "Paint a pebble",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 64,
+    "category": "Crafts & Making",
+    "title": "Make a recycled-paper notepad",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 65,
+    "category": "Crafts & Making",
+    "title": "Decorate a candle holder",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 66,
+    "category": "Crafts & Making",
+    "title": "Create a beaded phone charm",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 67,
+    "category": "Crafts & Making",
+    "title": "Try simple cross-stitch",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 68,
+    "category": "Crafts & Making",
+    "title": "Make a scrapbook pocket",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 69,
+    "category": "Crafts & Making",
+    "title": "Create a miniature room from a box",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 70,
+    "category": "Crafts & Making",
+    "title": "Make a fabric flower",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 71,
+    "category": "Crafts & Making",
+    "title": "Upcycle an old notebook cover",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 72,
+    "category": "Crafts & Making",
+    "title": "Create a DIY fridge magnet",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 73,
+    "category": "Crafts & Making",
+    "title": "Make a paper-cut silhouette",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 74,
+    "category": "Crafts & Making",
+    "title": "Try macrame with basic knots",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 75,
+    "category": "Reading & Writing",
+    "title": "Read one page of a book",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 76,
+    "category": "Reading & Writing",
+    "title": "Read one poem aloud",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 77,
+    "category": "Reading & Writing",
+    "title": "Read for 10 minutes without your phone",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 78,
+    "category": "Reading & Writing",
+    "title": "Start a short story",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 79,
+    "category": "Reading & Writing",
+    "title": "Write a letter to your future self",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 80,
+    "category": "Reading & Writing",
+    "title": "Write a six-word story",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 81,
+    "category": "Reading & Writing",
+    "title": "Write about a childhood memory",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 82,
+    "category": "Reading & Writing",
+    "title": "Read a short story by a new author",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 83,
+    "category": "Reading & Writing",
+    "title": "Write a poem about today's weather",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 84,
+    "category": "Reading & Writing",
+    "title": "Make a list of 20 things you love",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 85,
+    "category": "Reading & Writing",
+    "title": "Read a chapter in a different genre",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 86,
+    "category": "Reading & Writing",
+    "title": "Write a scene set in your hometown",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 87,
+    "category": "Reading & Writing",
+    "title": "Visit a library or bookshop",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 88,
+    "category": "Reading & Writing",
+    "title": "Write a letter you don't need to send",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 89,
+    "category": "Reading & Writing",
+    "title": "Read an essay about an unfamiliar topic",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 90,
+    "category": "Reading & Writing",
+    "title": "Write a tiny travel guide to your street",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 91,
+    "category": "Reading & Writing",
+    "title": "Describe a perfect ordinary day",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 92,
+    "category": "Reading & Writing",
+    "title": "Write a review of your current book",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 93,
+    "category": "Reading & Writing",
+    "title": "Try morning pages for 10 minutes",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 94,
+    "category": "Reading & Writing",
+    "title": "Write a story using three random words",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 95,
+    "category": "Reading & Writing",
+    "title": "Read outside for 15 minutes",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 96,
+    "category": "Reading & Writing",
+    "title": "Write a dialogue between two fictional people",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 97,
+    "category": "Reading & Writing",
+    "title": "Make a list of books you want to read",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 98,
+    "category": "Reading & Writing",
+    "title": "Read the first chapter of a classic",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 99,
+    "category": "Reading & Writing",
+    "title": "Write about a person who inspires you",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 100,
+    "category": "Reading & Writing",
+    "title": "Create a character and describe them",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 101,
+    "category": "Reading & Writing",
+    "title": "Write a postcard to someone",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 102,
+    "category": "Reading & Writing",
+    "title": "Read a magazine feature",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 103,
+    "category": "Reading & Writing",
+    "title": "Write a page about a place you miss",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 104,
+    "category": "Reading & Writing",
+    "title": "Try a haiku",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 105,
+    "category": "Reading & Writing",
+    "title": "Write a personal essay of 200 words",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 106,
+    "category": "Reading & Writing",
+    "title": "Read a book in a new setting",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 107,
+    "category": "Reading & Writing",
+    "title": "Make a quote collection from your reading",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 108,
+    "category": "Reading & Writing",
+    "title": "Write a happy memory in detail",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 109,
+    "category": "Reading & Writing",
+    "title": "Finish a short story",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 110,
+    "category": "Music & Dance",
+    "title": "Learn the chorus of a new song",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 111,
+    "category": "Music & Dance",
+    "title": "Make a playlist for a rainy day",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 112,
+    "category": "Music & Dance",
+    "title": "Dance to three favourite songs",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 113,
+    "category": "Music & Dance",
+    "title": "Sing karaoke at home",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 114,
+    "category": "Music & Dance",
+    "title": "Learn one verse of a Malayalam song",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 115,
+    "category": "Music & Dance",
+    "title": "Listen to an album from start to finish",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 116,
+    "category": "Music & Dance",
+    "title": "Try a beginner dance tutorial",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 117,
+    "category": "Music & Dance",
+    "title": "Learn a song in another language",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 118,
+    "category": "Music & Dance",
+    "title": "Record yourself singing for fun",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 119,
+    "category": "Music & Dance",
+    "title": "Make a soundtrack for your life",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 120,
+    "category": "Music & Dance",
+    "title": "Explore a music genre you rarely hear",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 121,
+    "category": "Music & Dance",
+    "title": "Learn the lyrics to a childhood favourite",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 122,
+    "category": "Music & Dance",
+    "title": "Try a 10-minute freestyle dance",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 123,
+    "category": "Music & Dance",
+    "title": "Make a playlist for a long drive",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 124,
+    "category": "Music & Dance",
+    "title": "Learn a simple rhythm pattern",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 125,
+    "category": "Music & Dance",
+    "title": "Sing while doing a small chore",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 126,
+    "category": "Music & Dance",
+    "title": "Discover five songs from a new decade",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 127,
+    "category": "Music & Dance",
+    "title": "Try humming and identifying a song",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 128,
+    "category": "Music & Dance",
+    "title": "Learn a short dance sequence",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 129,
+    "category": "Music & Dance",
+    "title": "Make a calm evening playlist",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 130,
+    "category": "Music & Dance",
+    "title": "Listen to live music locally",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 131,
+    "category": "Music & Dance",
+    "title": "Write down what a song makes you imagine",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 132,
+    "category": "Music & Dance",
+    "title": "Try a beginner vocal warm-up",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 133,
+    "category": "Music & Dance",
+    "title": "Have a one-song living-room dance party",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 134,
+    "category": "Music & Dance",
+    "title": "Learn the meaning behind a favourite song",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 135,
+    "category": "Music & Dance",
+    "title": "Make a playlist for your younger self",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 136,
+    "category": "Music & Dance",
+    "title": "Try a simple percussion instrument",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 137,
+    "category": "Music & Dance",
+    "title": "Share a song recommendation with a friend",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 138,
+    "category": "Music & Dance",
+    "title": "Learn one line of a song by heart",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 139,
+    "category": "Music & Dance",
+    "title": "Create a 15-minute music discovery session",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 140,
+    "category": "Travel & Exploration",
+    "title": "Take a new route on your evening walk",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 141,
+    "category": "Travel & Exploration",
+    "title": "Visit a nearby beach",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 142,
+    "category": "Travel & Exploration",
+    "title": "Explore a street you've never walked down",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 143,
+    "category": "Travel & Exploration",
+    "title": "Go on a solo tea or coffee date",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 144,
+    "category": "Travel & Exploration",
+    "title": "Watch the sunrise somewhere peaceful",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 145,
+    "category": "Travel & Exploration",
+    "title": "Watch the sunset without using your phone",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 146,
+    "category": "Travel & Exploration",
+    "title": "Visit a local museum or gallery",
+    "minutes": 120,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 147,
+    "category": "Travel & Exploration",
+    "title": "Explore a new bookshop",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 148,
+    "category": "Travel & Exploration",
+    "title": "Take a bus to a nearby place and wander",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 149,
+    "category": "Travel & Exploration",
+    "title": "Have a small picnic outdoors",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 150,
+    "category": "Travel & Exploration",
+    "title": "Visit a garden or park",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 151,
+    "category": "Travel & Exploration",
+    "title": "Try a local snack from a new shop",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 152,
+    "category": "Travel & Exploration",
+    "title": "Explore a heritage building",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 153,
+    "category": "Travel & Exploration",
+    "title": "Take a photo walk in your neighbourhood",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 154,
+    "category": "Travel & Exploration",
+    "title": "Visit a market and notice the colours",
+    "minutes": 120,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 155,
+    "category": "Travel & Exploration",
+    "title": "Plan a low-cost day trip",
+    "minutes": 120,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 156,
+    "category": "Travel & Exploration",
+    "title": "Go for a nature walk",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 157,
+    "category": "Travel & Exploration",
+    "title": "Visit a place from your childhood",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 158,
+    "category": "Travel & Exploration",
+    "title": "Explore a nearby village",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 159,
+    "category": "Travel & Exploration",
+    "title": "Spend an hour by the water",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 160,
+    "category": "Travel & Exploration",
+    "title": "Visit a cafe you've been curious about",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 161,
+    "category": "Travel & Exploration",
+    "title": "Take yourself out for breakfast",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 162,
+    "category": "Travel & Exploration",
+    "title": "Explore a local art or craft store",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 163,
+    "category": "Travel & Exploration",
+    "title": "Find a viewpoint near you",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 164,
+    "category": "Travel & Exploration",
+    "title": "Visit a public library",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 165,
+    "category": "Travel & Exploration",
+    "title": "Take a short train journey to explore a town",
+    "minutes": 120,
+    "budget": "Under ₹100",
+    "energy": "High",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 166,
+    "category": "Travel & Exploration",
+    "title": "Go to a local exhibition or fair",
+    "minutes": 120,
+    "budget": "Under ₹100",
+    "energy": "High",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 167,
+    "category": "Travel & Exploration",
+    "title": "Walk around a new neighbourhood",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 168,
+    "category": "Travel & Exploration",
+    "title": "Visit a temple or historic site as a cultural outing",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 169,
+    "category": "Travel & Exploration",
+    "title": "Plan a future weekend adventure",
+    "minutes": 120,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 170,
+    "category": "Travel & Exploration",
+    "title": "Try a new route home",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 171,
+    "category": "Travel & Exploration",
+    "title": "Explore a local flower shop",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 172,
+    "category": "Travel & Exploration",
+    "title": "Visit a quiet place and sketch there",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 173,
+    "category": "Travel & Exploration",
+    "title": "Take a spontaneous afternoon outing",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 174,
+    "category": "Travel & Exploration",
+    "title": "Find a place to watch boats or birds",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 175,
+    "category": "Travel & Exploration",
+    "title": "Go on a budget-friendly photo adventure",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 176,
+    "category": "Travel & Exploration",
+    "title": "Explore a new part of your hometown",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 177,
+    "category": "Journaling & Memory Keeping",
+    "title": "Write three lines about today",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 178,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a tiny daily scrapbook page",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 179,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a page with today's colours",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 180,
+    "category": "Journaling & Memory Keeping",
+    "title": "Print one photo and write its story",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 181,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page about a small win",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 182,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a monthly mood colour key",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 183,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a list of things that feel like home",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 184,
+    "category": "Journaling & Memory Keeping",
+    "title": "Start a commonplace book page",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 185,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a page of favourite words",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 186,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a mini vision collage",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 187,
+    "category": "Journaling & Memory Keeping",
+    "title": "Document today's outfit",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 188,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page about a favourite meal",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 189,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a pocket for loose memories",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 190,
+    "category": "Journaling & Memory Keeping",
+    "title": "Write down a conversation you want to remember",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 191,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page about your current season of life",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 192,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a gratitude list without overthinking",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 193,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a ticket-and-receipt memory page",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 194,
+    "category": "Journaling & Memory Keeping",
+    "title": "Draw a map of a meaningful place",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 195,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a page of things you want to try",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 196,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a 'currently' page",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 197,
+    "category": "Journaling & Memory Keeping",
+    "title": "Document a day using only pictures",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 198,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page about someone you love",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 199,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a tiny bucket list",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 200,
+    "category": "Journaling & Memory Keeping",
+    "title": "Write a note to your past self",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 201,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page inspired by a colour",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 202,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a travel memory spread",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 203,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page of tiny sketches from the week",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 204,
+    "category": "Journaling & Memory Keeping",
+    "title": "Record a favourite childhood smell or sound",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 205,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a 'things I noticed' page",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 206,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a collage from packaging",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 207,
+    "category": "Journaling & Memory Keeping",
+    "title": "Write a letter to December 2027",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 208,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a page for an ordinary happy moment",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 209,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a mini timeline of this month",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 210,
+    "category": "Journaling & Memory Keeping",
+    "title": "Collect five words from your day",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 211,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a page celebrating something you finished",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 212,
+    "category": "Photography & Filmmaking",
+    "title": "Take five photos of interesting shadows",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 213,
+    "category": "Photography & Filmmaking",
+    "title": "Make a 15-second day-in-my-life video",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 214,
+    "category": "Photography & Filmmaking",
+    "title": "Film a slow-motion everyday moment",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 215,
+    "category": "Photography & Filmmaking",
+    "title": "Photograph five things in one colour",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 216,
+    "category": "Photography & Filmmaking",
+    "title": "Make a mini vlog of your morning",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 217,
+    "category": "Photography & Filmmaking",
+    "title": "Learn one phone-camera setting",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 218,
+    "category": "Photography & Filmmaking",
+    "title": "Create a 30-second neighbourhood film",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 219,
+    "category": "Photography & Filmmaking",
+    "title": "Photograph reflections",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 220,
+    "category": "Photography & Filmmaking",
+    "title": "Make a photo story with five frames",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 221,
+    "category": "Photography & Filmmaking",
+    "title": "Edit an old travel clip",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 222,
+    "category": "Photography & Filmmaking",
+    "title": "Try a top-down food video",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 223,
+    "category": "Photography & Filmmaking",
+    "title": "Film a tiny nature documentary",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 224,
+    "category": "Photography & Filmmaking",
+    "title": "Take portraits of a friend with permission",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 225,
+    "category": "Photography & Filmmaking",
+    "title": "Make a before-and-after editing experiment",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 226,
+    "category": "Photography & Filmmaking",
+    "title": "Create a cinematic coffee-making clip",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 227,
+    "category": "Photography & Filmmaking",
+    "title": "Photograph textures around your home",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 228,
+    "category": "Photography & Filmmaking",
+    "title": "Learn a simple video transition",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 229,
+    "category": "Photography & Filmmaking",
+    "title": "Make a one-minute silent vlog",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 230,
+    "category": "Photography & Filmmaking",
+    "title": "Create a reel using only natural sounds",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 231,
+    "category": "Photography & Filmmaking",
+    "title": "Try a different camera angle",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 232,
+    "category": "Photography & Filmmaking",
+    "title": "Make a photo diary of one hour",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 233,
+    "category": "Photography & Filmmaking",
+    "title": "Film a sunset timelapse",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 234,
+    "category": "Photography & Filmmaking",
+    "title": "Edit a video to match music beats",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 235,
+    "category": "Photography & Filmmaking",
+    "title": "Create a mini montage of your favourite things",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 236,
+    "category": "Photography & Filmmaking",
+    "title": "Take a self-portrait using a timer",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 237,
+    "category": "Photography & Filmmaking",
+    "title": "Make a short video about your hometown",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 238,
+    "category": "Photography & Filmmaking",
+    "title": "Learn basic colour correction",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 239,
+    "category": "Photography & Filmmaking",
+    "title": "Photograph a local market",
+    "minutes": 120,
+    "budget": "Free",
+    "energy": "High",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 240,
+    "category": "Photography & Filmmaking",
+    "title": "Create a three-shot storytelling sequence",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 241,
+    "category": "Photography & Filmmaking",
+    "title": "Make a stop-motion clip with objects",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 242,
+    "category": "Photography & Filmmaking",
+    "title": "Record ambient sounds for a future vlog",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 243,
+    "category": "Photography & Filmmaking",
+    "title": "Try manual focus or exposure controls",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 244,
+    "category": "Photography & Filmmaking",
+    "title": "Create a photo collage from one outing",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 245,
+    "category": "Photography & Filmmaking",
+    "title": "Make a tiny behind-the-scenes video",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 246,
+    "category": "Photography & Filmmaking",
+    "title": "Organise and revisit your favourite photos",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 247,
+    "category": "Learning & Curiosity",
+    "title": "Learn five words in a new language",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 248,
+    "category": "Learning & Curiosity",
+    "title": "Watch a short astronomy lesson",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 249,
+    "category": "Learning & Curiosity",
+    "title": "Learn one fact about ocean life",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 250,
+    "category": "Learning & Curiosity",
+    "title": "Explore the history of your hometown",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 251,
+    "category": "Learning & Curiosity",
+    "title": "Learn a basic sign-language greeting",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 252,
+    "category": "Learning & Curiosity",
+    "title": "Watch a beginner drawing lesson",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 253,
+    "category": "Learning & Curiosity",
+    "title": "Learn how a camera lens works",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 254,
+    "category": "Learning & Curiosity",
+    "title": "Read about an unfamiliar artist",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 255,
+    "category": "Learning & Curiosity",
+    "title": "Learn one simple spreadsheet trick",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 256,
+    "category": "Learning & Curiosity",
+    "title": "Explore a topic in psychology",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 257,
+    "category": "Learning & Curiosity",
+    "title": "Learn the basics of constellations",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 258,
+    "category": "Learning & Curiosity",
+    "title": "Watch a short architecture documentary",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 259,
+    "category": "Learning & Curiosity",
+    "title": "Learn a new keyboard shortcut",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 260,
+    "category": "Learning & Curiosity",
+    "title": "Explore the history of a local art form",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 261,
+    "category": "Learning & Curiosity",
+    "title": "Learn how flowers grow from seed",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 262,
+    "category": "Learning & Curiosity",
+    "title": "Try a beginner calligraphy lesson",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 263,
+    "category": "Learning & Curiosity",
+    "title": "Learn one fact about Lakshadweep",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 264,
+    "category": "Learning & Curiosity",
+    "title": "Explore a new country's culture",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 265,
+    "category": "Learning & Curiosity",
+    "title": "Learn a simple map-reading skill",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 266,
+    "category": "Learning & Curiosity",
+    "title": "Watch a short science experiment",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 267,
+    "category": "Learning & Curiosity",
+    "title": "Learn the basics of film composition",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 268,
+    "category": "Learning & Curiosity",
+    "title": "Study one interesting building",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 269,
+    "category": "Learning & Curiosity",
+    "title": "Learn a new Malayalam word or phrase",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 270,
+    "category": "Learning & Curiosity",
+    "title": "Explore a musical instrument's history",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 271,
+    "category": "Learning & Curiosity",
+    "title": "Learn a simple knot",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 272,
+    "category": "Learning & Curiosity",
+    "title": "Read about an inspiring woman in history",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 273,
+    "category": "Learning & Curiosity",
+    "title": "Learn how to identify three birds",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 274,
+    "category": "Learning & Curiosity",
+    "title": "Explore the basics of colour theory",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 275,
+    "category": "Learning & Curiosity",
+    "title": "Learn one useful first-aid concept from a trusted source",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 276,
+    "category": "Learning & Curiosity",
+    "title": "Watch a short nature documentary",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 277,
+    "category": "Learning & Curiosity",
+    "title": "Learn a new recipe technique",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 278,
+    "category": "Learning & Curiosity",
+    "title": "Explore a topic in marine conservation",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 279,
+    "category": "Learning & Curiosity",
+    "title": "Learn a basic budgeting concept",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 280,
+    "category": "Learning & Curiosity",
+    "title": "Study one famous painting",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 281,
+    "category": "Learning & Curiosity",
+    "title": "Learn something about the night sky",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 282,
+    "category": "Food & Little Pleasures",
+    "title": "Make your favourite tea or coffee slowly",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 283,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new breakfast recipe",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 284,
+    "category": "Food & Little Pleasures",
+    "title": "Bake a small batch of cookies",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 285,
+    "category": "Food & Little Pleasures",
+    "title": "Make a fruit bowl that looks beautiful",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 286,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new chutney",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 287,
+    "category": "Food & Little Pleasures",
+    "title": "Make homemade lemonade",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 288,
+    "category": "Food & Little Pleasures",
+    "title": "Prepare a picnic snack box",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 289,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new dosa or puttu variation",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 290,
+    "category": "Food & Little Pleasures",
+    "title": "Make a one-person dessert",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 291,
+    "category": "Food & Little Pleasures",
+    "title": "Visit a bakery and try one new item",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 292,
+    "category": "Food & Little Pleasures",
+    "title": "Cook a recipe from another state",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 293,
+    "category": "Food & Little Pleasures",
+    "title": "Make a colourful salad",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 294,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new herbal drink",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 295,
+    "category": "Food & Little Pleasures",
+    "title": "Make your favourite childhood snack",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 296,
+    "category": "Food & Little Pleasures",
+    "title": "Prepare a special weekend breakfast",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 297,
+    "category": "Food & Little Pleasures",
+    "title": "Decorate a homemade cake or cupcake",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 298,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new sandwich combination",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 299,
+    "category": "Food & Little Pleasures",
+    "title": "Make a simple pasta dish",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 300,
+    "category": "Food & Little Pleasures",
+    "title": "Create a tasting plate with seasonal fruit",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 301,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new local street-food snack",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 302,
+    "category": "Food & Little Pleasures",
+    "title": "Make a comforting soup",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 303,
+    "category": "Food & Little Pleasures",
+    "title": "Prepare a pretty evening snack",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 304,
+    "category": "Food & Little Pleasures",
+    "title": "Learn to make one new dip",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 305,
+    "category": "Food & Little Pleasures",
+    "title": "Have a phone-free meal",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 306,
+    "category": "Food & Little Pleasures",
+    "title": "Make a homemade iced drink",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 307,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new spice combination",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 308,
+    "category": "Food & Little Pleasures",
+    "title": "Cook a meal with a family member",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 309,
+    "category": "Food & Little Pleasures",
+    "title": "Make a small batch of jam or pickle",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 310,
+    "category": "Food & Little Pleasures",
+    "title": "Create a themed movie-night snack",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 311,
+    "category": "Food & Little Pleasures",
+    "title": "Try a recipe from a cookbook",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 312,
+    "category": "Food & Little Pleasures",
+    "title": "Make a special lunch using pantry ingredients",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 313,
+    "category": "Food & Little Pleasures",
+    "title": "Visit a tea shop",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 314,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new seasonal fruit",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 315,
+    "category": "Food & Little Pleasures",
+    "title": "Make a little dessert for someone",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 316,
+    "category": "Food & Little Pleasures",
+    "title": "Have breakfast somewhere outdoors",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 317,
+    "category": "Slow Living & Connection",
+    "title": "Sit in the sunshine for five minutes",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 318,
+    "category": "Slow Living & Connection",
+    "title": "Water your plants and notice new growth",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 319,
+    "category": "Slow Living & Connection",
+    "title": "Take a gentle 10-minute walk",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 320,
+    "category": "Slow Living & Connection",
+    "title": "Stretch to one favourite song",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 321,
+    "category": "Slow Living & Connection",
+    "title": "Call someone you miss",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 322,
+    "category": "Slow Living & Connection",
+    "title": "Send a thoughtful voice note",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 323,
+    "category": "Slow Living & Connection",
+    "title": "Arrange flowers in a jar",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 324,
+    "category": "Slow Living & Connection",
+    "title": "Spend 15 minutes without screens",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 325,
+    "category": "Slow Living & Connection",
+    "title": "Watch clouds for a little while",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 326,
+    "category": "Slow Living & Connection",
+    "title": "Make your bed feel extra cosy",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 327,
+    "category": "Slow Living & Connection",
+    "title": "Do a small act of kindness",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 328,
+    "category": "Slow Living & Connection",
+    "title": "Have a slow evening shower",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 329,
+    "category": "Slow Living & Connection",
+    "title": "Sit outside and listen to birds",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 330,
+    "category": "Slow Living & Connection",
+    "title": "Write down three things that felt good",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 331,
+    "category": "Slow Living & Connection",
+    "title": "Invite a friend for a walk",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 332,
+    "category": "Slow Living & Connection",
+    "title": "Do a gentle mobility session",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 333,
+    "category": "Slow Living & Connection",
+    "title": "Tidy one tiny corner and make it lovely",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 334,
+    "category": "Slow Living & Connection",
+    "title": "Make a cosy reading corner",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 335,
+    "category": "Slow Living & Connection",
+    "title": "Feed birds where appropriate and safely",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 336,
+    "category": "Slow Living & Connection",
+    "title": "Spend time with a pet",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 337,
+    "category": "Slow Living & Connection",
+    "title": "Have a conversation with an older relative",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 338,
+    "category": "Slow Living & Connection",
+    "title": "Make a small care package for someone",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 339,
+    "category": "Slow Living & Connection",
+    "title": "Take yourself on a no-spend date",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 340,
+    "category": "Slow Living & Connection",
+    "title": "Listen to rain or nature sounds",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 341,
+    "category": "Slow Living & Connection",
+    "title": "Try a simple breathing exercise",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 342,
+    "category": "Slow Living & Connection",
+    "title": "Have a phone-free hour with family",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 343,
+    "category": "Slow Living & Connection",
+    "title": "Watch the sky change colour",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 344,
+    "category": "Slow Living & Connection",
+    "title": "Make a list of people you want to reconnect with",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 345,
+    "category": "Slow Living & Connection",
+    "title": "Take a nap without guilt",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 346,
+    "category": "Slow Living & Connection",
+    "title": "Have a board-game evening",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 347,
+    "category": "Slow Living & Connection",
+    "title": "Volunteer for a local community activity",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 348,
+    "category": "Slow Living & Connection",
+    "title": "Share a homemade treat with a neighbour",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 349,
+    "category": "Slow Living & Connection",
+    "title": "Sit quietly with a cup of tea",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 350,
+    "category": "Slow Living & Connection",
+    "title": "Plan a friend catch-up",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 351,
+    "category": "Slow Living & Connection",
+    "title": "Do something kind for your future self",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 352,
+    "category": "Slow Living & Connection",
+    "title": "Have a mini picnic at home",
+    "minutes": 60,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 353,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (353)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 354,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (354)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 355,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (355)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 356,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (356)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 357,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (357)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 358,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (358)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 359,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (359)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 360,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (360)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 361,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (361)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 362,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (362)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 363,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (363)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 364,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (364)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 365,
+    "category": "Slow Living & Connection",
+    "title": "Make a tiny moment special: choose one thing you enjoy and give it your full attention (365)",
+    "minutes": 5,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 366,
+    "category": "Art & Painting",
+    "title": "Paint a tiny postcard series",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 367,
+    "category": "Art & Painting",
+    "title": "Sketch a corner of your room",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 368,
+    "category": "Art & Painting",
+    "title": "Make a colour palette from your lunch",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 369,
+    "category": "Art & Painting",
+    "title": "Draw a plant using only geometric shapes",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 370,
+    "category": "Art & Painting",
+    "title": "Paint a rainy window",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 371,
+    "category": "Art & Painting",
+    "title": "Try a two-colour painting",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 372,
+    "category": "Art & Painting",
+    "title": "Illustrate a favourite quote",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 373,
+    "category": "Art & Painting",
+    "title": "Draw five different leaves",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 374,
+    "category": "Art & Painting",
+    "title": "Make a mini abstract diptych",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 375,
+    "category": "Art & Painting",
+    "title": "Paint a memory as a landscape",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 376,
+    "category": "Art & Painting",
+    "title": "Try continuous-line portrait drawing",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 377,
+    "category": "Art & Painting",
+    "title": "Create a tiny still life",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 378,
+    "category": "Art & Painting",
+    "title": "Draw your favourite shoes",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 379,
+    "category": "Art & Painting",
+    "title": "Paint a flower in an unusual colour",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 380,
+    "category": "Art & Painting",
+    "title": "Make a visual diary of your day",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 381,
+    "category": "Crafts & Making",
+    "title": "Make a tiny paper banner",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 382,
+    "category": "Crafts & Making",
+    "title": "Create a washi tape sampler card",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 383,
+    "category": "Crafts & Making",
+    "title": "Decorate a pencil",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 384,
+    "category": "Crafts & Making",
+    "title": "Make a paper bead necklace",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 385,
+    "category": "Crafts & Making",
+    "title": "Create a mini paper weaving",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 386,
+    "category": "Crafts & Making",
+    "title": "Turn a jar into a pen holder",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 387,
+    "category": "Crafts & Making",
+    "title": "Make a handmade paper tag set",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 388,
+    "category": "Crafts & Making",
+    "title": "Create a tiny origami box",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 389,
+    "category": "Crafts & Making",
+    "title": "Design a reusable gift wrap",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 390,
+    "category": "Crafts & Making",
+    "title": "Make a little felt brooch",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 391,
+    "category": "Crafts & Making",
+    "title": "Create a pressed leaf frame",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 392,
+    "category": "Crafts & Making",
+    "title": "Make a mini paper theatre",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 393,
+    "category": "Crafts & Making",
+    "title": "Decorate a storage tin",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 394,
+    "category": "Crafts & Making",
+    "title": "Make a simple ribbon bookmark",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 395,
+    "category": "Crafts & Making",
+    "title": "Create a handmade mini calendar",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 396,
+    "category": "Reading & Writing",
+    "title": "Read a short piece of flash fiction",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 397,
+    "category": "Reading & Writing",
+    "title": "Write a letter from your future self",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 398,
+    "category": "Reading & Writing",
+    "title": "Describe a place using all five senses",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 399,
+    "category": "Reading & Writing",
+    "title": "Write a tiny mystery story",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 400,
+    "category": "Reading & Writing",
+    "title": "Read a chapter of a graphic novel",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 401,
+    "category": "Reading & Writing",
+    "title": "Write a page about a person you admire",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 402,
+    "category": "Reading & Writing",
+    "title": "Create a list of 10 story ideas",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 403,
+    "category": "Reading & Writing",
+    "title": "Write a dialogue overheard in a cafe (fictionalised)",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 404,
+    "category": "Reading & Writing",
+    "title": "Read a folktale from another culture",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 405,
+    "category": "Reading & Writing",
+    "title": "Write a poem without using the letter 'e'",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 406,
+    "category": "Reading & Writing",
+    "title": "Make a mini book review",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 407,
+    "category": "Reading & Writing",
+    "title": "Write a story in exactly 100 words",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 408,
+    "category": "Reading & Writing",
+    "title": "Read an article about an artist",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 409,
+    "category": "Reading & Writing",
+    "title": "Write a scene that starts with a smell",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 410,
+    "category": "Reading & Writing",
+    "title": "Create a personal dictionary of favourite words",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 411,
+    "category": "Music & Dance",
+    "title": "Learn the opening lines of a new song",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 412,
+    "category": "Music & Dance",
+    "title": "Try a beginner hand-clap rhythm",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 413,
+    "category": "Music & Dance",
+    "title": "Make a playlist for a fictional character",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 414,
+    "category": "Music & Dance",
+    "title": "Dance for one song with the curtains closed",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 415,
+    "category": "Music & Dance",
+    "title": "Learn a simple chorus in sign language",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 416,
+    "category": "Music & Dance",
+    "title": "Explore a film soundtrack",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 417,
+    "category": "Music & Dance",
+    "title": "Try a vocal breathing exercise",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 418,
+    "category": "Music & Dance",
+    "title": "Make a playlist for a train journey",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 419,
+    "category": "Music & Dance",
+    "title": "Sing a song in a different key just for fun",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 420,
+    "category": "Music & Dance",
+    "title": "Learn a simple folk dance step",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 421,
+    "category": "Music & Dance",
+    "title": "Listen to a song from a country you have never visited",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 422,
+    "category": "Music & Dance",
+    "title": "Record a voice memo of a melody you make up",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 423,
+    "category": "Music & Dance",
+    "title": "Make a playlist of songs from your childhood",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 424,
+    "category": "Music & Dance",
+    "title": "Try a 5-minute dance warm-up",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 425,
+    "category": "Music & Dance",
+    "title": "Learn a song's story or background",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 426,
+    "category": "Travel & Exploration",
+    "title": "Explore a new lane in your neighbourhood",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 427,
+    "category": "Travel & Exploration",
+    "title": "Visit a local waterfront",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 428,
+    "category": "Travel & Exploration",
+    "title": "Take a short ferry or boat ride if available",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 429,
+    "category": "Travel & Exploration",
+    "title": "Find a public spot to watch the world go by",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 430,
+    "category": "Travel & Exploration",
+    "title": "Visit a local craft cooperative",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 431,
+    "category": "Travel & Exploration",
+    "title": "Explore a new bus route",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 432,
+    "category": "Travel & Exploration",
+    "title": "Find a quiet place to watch birds",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 433,
+    "category": "Travel & Exploration",
+    "title": "Take a friend on a surprise snack walk",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 434,
+    "category": "Travel & Exploration",
+    "title": "Visit a local cultural centre",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 435,
+    "category": "Travel & Exploration",
+    "title": "Explore a new part of a familiar market",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 436,
+    "category": "Travel & Exploration",
+    "title": "Find a free public event",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 437,
+    "category": "Travel & Exploration",
+    "title": "Take a mini architecture walk",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 438,
+    "category": "Travel & Exploration",
+    "title": "Visit a local nursery",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 439,
+    "category": "Travel & Exploration",
+    "title": "Spend an hour exploring a town square",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 440,
+    "category": "Travel & Exploration",
+    "title": "Plan a sunrise breakfast outing",
+    "minutes": 60,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Outdoor"
+  },
+  {
+    "id": 441,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page of tiny moments from this week",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 442,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a page using only scraps",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 443,
+    "category": "Journaling & Memory Keeping",
+    "title": "Document a favourite sound",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 444,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a mini 'I tried this' page",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 445,
+    "category": "Journaling & Memory Keeping",
+    "title": "Write a list of things you want to remember",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 446,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a page about your current favourite things",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 447,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page of colours you saw today",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 448,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a memory envelope",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 449,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page about a small kindness",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 450,
+    "category": "Journaling & Memory Keeping",
+    "title": "Document a new place with words and sketches",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 451,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page of little victories",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 452,
+    "category": "Journaling & Memory Keeping",
+    "title": "Create a mini month-in-review collage",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 453,
+    "category": "Journaling & Memory Keeping",
+    "title": "Write a note to open in six months",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 454,
+    "category": "Journaling & Memory Keeping",
+    "title": "Make a page about a meal you loved",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 455,
+    "category": "Journaling & Memory Keeping",
+    "title": "Collect a few words from a conversation",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 456,
+    "category": "Photography & Filmmaking",
+    "title": "Make a 10-frame photo story",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 457,
+    "category": "Photography & Filmmaking",
+    "title": "Film your favourite everyday object",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 458,
+    "category": "Photography & Filmmaking",
+    "title": "Try a match cut in a short video",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 459,
+    "category": "Photography & Filmmaking",
+    "title": "Photograph a colour gradient in nature",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 460,
+    "category": "Photography & Filmmaking",
+    "title": "Make a 20-second rainy-day video",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 461,
+    "category": "Photography & Filmmaking",
+    "title": "Create a tiny film with no faces",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 462,
+    "category": "Photography & Filmmaking",
+    "title": "Try a portrait using window light",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 463,
+    "category": "Photography & Filmmaking",
+    "title": "Make a video with three different shot sizes",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 464,
+    "category": "Photography & Filmmaking",
+    "title": "Photograph a doorway in your area",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 465,
+    "category": "Photography & Filmmaking",
+    "title": "Create a before-and-after colour grade",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 466,
+    "category": "Photography & Filmmaking",
+    "title": "Film a one-minute walk",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 467,
+    "category": "Photography & Filmmaking",
+    "title": "Make a photo series about circles",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 468,
+    "category": "Photography & Filmmaking",
+    "title": "Try a reflection portrait",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 469,
+    "category": "Photography & Filmmaking",
+    "title": "Create a silent recipe video",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 470,
+    "category": "Photography & Filmmaking",
+    "title": "Make a montage of small details",
+    "minutes": 30,
+    "budget": "Free",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 471,
+    "category": "Learning & Curiosity",
+    "title": "Learn five constellations or star patterns",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 472,
+    "category": "Learning & Curiosity",
+    "title": "Explore the basics of marine ecosystems",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 473,
+    "category": "Learning & Curiosity",
+    "title": "Learn one new editing shortcut",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 474,
+    "category": "Learning & Curiosity",
+    "title": "Read about a woman explorer",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 475,
+    "category": "Learning & Curiosity",
+    "title": "Learn a simple phrase in Jasari or another language",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 476,
+    "category": "Learning & Curiosity",
+    "title": "Explore why colours affect visual design",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 477,
+    "category": "Learning & Curiosity",
+    "title": "Learn how paper is recycled",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 478,
+    "category": "Learning & Curiosity",
+    "title": "Watch a short lesson about birds",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 479,
+    "category": "Learning & Curiosity",
+    "title": "Learn one fact about Kerala's art traditions",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 480,
+    "category": "Learning & Curiosity",
+    "title": "Explore the basics of storytelling",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 481,
+    "category": "Learning & Curiosity",
+    "title": "Learn how a camera sensor works",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 482,
+    "category": "Learning & Curiosity",
+    "title": "Discover the history of postcards",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 483,
+    "category": "Learning & Curiosity",
+    "title": "Learn a simple origami fold",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 484,
+    "category": "Learning & Curiosity",
+    "title": "Explore a new country's traditional food",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 485,
+    "category": "Learning & Curiosity",
+    "title": "Learn one new word in a language you are curious about",
+    "minutes": 15,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 486,
+    "category": "Food & Little Pleasures",
+    "title": "Make a colourful fruit chaat",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 487,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new chai variation",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 488,
+    "category": "Food & Little Pleasures",
+    "title": "Make a small batch of pancakes",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 489,
+    "category": "Food & Little Pleasures",
+    "title": "Create a snack inspired by a travel memory",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 490,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new egg or vegetable breakfast",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 491,
+    "category": "Food & Little Pleasures",
+    "title": "Make a homemade popsicle",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 492,
+    "category": "Food & Little Pleasures",
+    "title": "Prepare a pretty lunch plate",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 493,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new sandwich sauce",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 494,
+    "category": "Food & Little Pleasures",
+    "title": "Make a warm drink and read beside a window",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 495,
+    "category": "Food & Little Pleasures",
+    "title": "Create a tasting of three kinds of fruit",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 496,
+    "category": "Food & Little Pleasures",
+    "title": "Try a simple Kerala snack recipe",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 497,
+    "category": "Food & Little Pleasures",
+    "title": "Make a one-mug cake",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 498,
+    "category": "Food & Little Pleasures",
+    "title": "Prepare a picnic with whatever is at home",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 499,
+    "category": "Food & Little Pleasures",
+    "title": "Try a new way to serve your usual breakfast",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 500,
+    "category": "Food & Little Pleasures",
+    "title": "Make a small treat for a friend",
+    "minutes": 30,
+    "budget": "Under ₹100",
+    "energy": "Medium",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 501,
+    "category": "Slow Living & Connection",
+    "title": "Sit with your favourite song and do nothing else",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 502,
+    "category": "Slow Living & Connection",
+    "title": "Take a mindful five-minute balcony break",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 503,
+    "category": "Slow Living & Connection",
+    "title": "Write a kind message to yourself",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 504,
+    "category": "Slow Living & Connection",
+    "title": "Notice five things on a slow walk",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 505,
+    "category": "Slow Living & Connection",
+    "title": "Spend 10 minutes with a houseplant",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 506,
+    "category": "Slow Living & Connection",
+    "title": "Have a no-spend afternoon",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 507,
+    "category": "Slow Living & Connection",
+    "title": "Look at old photos and choose one favourite",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 508,
+    "category": "Slow Living & Connection",
+    "title": "Make a small playlist for a friend",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 509,
+    "category": "Slow Living & Connection",
+    "title": "Do a gentle stretch before bed",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 510,
+    "category": "Slow Living & Connection",
+    "title": "Watch the evening light from your window",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 511,
+    "category": "Slow Living & Connection",
+    "title": "Make a list of people who make you feel at home",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 512,
+    "category": "Slow Living & Connection",
+    "title": "Spend time doing a hobby without documenting it",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 513,
+    "category": "Slow Living & Connection",
+    "title": "Take a slow walk without a destination",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 514,
+    "category": "Slow Living & Connection",
+    "title": "Make a cosy corner for reading",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  },
+  {
+    "id": 515,
+    "category": "Slow Living & Connection",
+    "title": "Give yourself an hour without a productivity goal",
+    "minutes": 10,
+    "budget": "Free",
+    "energy": "Low",
+    "setting": "Indoor / Anywhere"
+  }
+]

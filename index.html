@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff5df"><title>Your Daily Dose of Yellow ☀</title>
+<style>
+:root{--ink:#342d46;--muted:#766f86;--paper:#fffdf8;--yellow:#ffd84d;--pink:#ff9eb5;--coral:#ff806d;--lilac:#b9a4ff;--mint:#9ee6c4;--blue:#9edcff;--peach:#ffc99c;--line:#eee5f5;--shadow:0 14px 34px #51416b18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 3% 8%,#ffe6a6 0 105px,transparent 106px),radial-gradient(circle at 96% 16%,#ffd5e2 0 130px,transparent 131px),radial-gradient(circle at 4% 82%,#d9f7e9 0 120px,transparent 121px),#fff9ef;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}
+header{position:relative;overflow:hidden;padding:34px 18px 25px;text-align:center;background:linear-gradient(115deg,#ffe16a 0%,#ffc4cf 48%,#c9baff 100%);border-bottom:4px solid #fff}
+header:before,header:after{content:"✿";position:absolute;font-size:54px;color:#fff9;transform:rotate(-15deg)}header:before{left:8%;top:18px}header:after{right:9%;bottom:5px;font-size:66px}
+.brand{font-family:Georgia,serif;font-size:clamp(32px,7vw,56px);color:#4c376d;margin:7px 0;text-shadow:2px 3px 0 #fff8}.tag{letter-spacing:2px;text-transform:uppercase;font-size:10px;color:#654e79;font-weight:800}
+.wrap{max-width:1080px;margin:auto;padding:16px}.nav{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:12px 0 20px}
+button,.tab{border:2px solid #fff;border-radius:999px;padding:11px 17px;background:#fff;box-shadow:0 4px 12px #56446b16;color:var(--ink);font-weight:800;cursor:pointer;transition:transform .16s,box-shadow .16s}button:hover,.tab:hover{transform:translateY(-2px);box-shadow:0 7px 16px #56446b22}button.primary{background:var(--yellow);border-color:#ffe991}button.soft{background:#ffdce5;border-color:#ffeaf0}button:focus,input:focus,select:focus,textarea:focus{outline:3px solid #b9a4ff;outline-offset:2px}.tab.active{background:#cbbaff;border-color:#e7deff}
+.panel{position:relative;background:#fff;border:2px solid #fff;border-radius:26px;padding:22px;box-shadow:var(--shadow);margin:14px 0;overflow:hidden}.panel:after{content:"✦";position:absolute;right:18px;top:12px;color:#ffc4cf;font-size:20px;pointer-events:none}
+h2{font-family:Georgia,serif;font-weight:600;color:#5c477a;margin:0 0 12px;font-size:28px}.muted{color:var(--muted);font-size:13px;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px}.stat{border-radius:22px;padding:18px;background:linear-gradient(135deg,#fff0a8,#ffe0b5);border:2px solid #fff;box-shadow:0 8px 18px #705c3610}.stat:nth-child(2){background:linear-gradient(135deg,#ffd6e1,#ffc4c9)}.stat:nth-child(3){background:linear-gradient(135deg,#d8ceff,#c3d6ff)}.stat:nth-child(4){background:linear-gradient(135deg,#c5f4dc,#b9e9f2)}.big{font-size:32px;font-weight:900;color:#49375f}
+label{font-size:12px;color:#6e6680;display:block;margin:8px 0 5px;font-weight:750}input,select,textarea{width:100%;border:2px solid #eee5f5;background:#fff;border-radius:14px;padding:11px;color:var(--ink);font:inherit}.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.wheel{border:3px dashed #ffb2c2;border-radius:26px;padding:24px;text-align:center;background:radial-gradient(circle at 10% 15%,#fff 0 4%,transparent 4.5%),linear-gradient(135deg,#fff3b8,#ffe0e9 52%,#e3dcff)}.wheel-stage{position:relative;width:min(270px,75vw);aspect-ratio:1;margin:12px auto 18px}.spinner-disc{width:100%;height:100%;border-radius:50%;border:8px solid #fff;box-shadow:0 8px 24px #59466b30,inset 0 0 0 2px #fff9;background:conic-gradient(#ff9eb5 0 45deg,#ffd84d 45deg 90deg,#9ee6c4 90deg 135deg,#9edcff 135deg 180deg,#b9a4ff 180deg 225deg,#ffc99c 225deg 270deg,#ff806d 270deg 315deg,#f5d9ff 315deg 360deg);transition:transform 4.2s cubic-bezier(.12,.72,.12,1);will-change:transform}.spinner-disc:after{content:"";position:absolute;inset:35%;border-radius:50%;background:#fff;border:5px solid #fff5c7;box-shadow:0 3px 10px #59466b30}.wheel-pointer{position:absolute;z-index:2;top:-9px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:17px solid transparent;border-right:17px solid transparent;border-top:34px solid #573b70;filter:drop-shadow(0 2px 2px #0002)}.spin-center{position:absolute;z-index:3;inset:42%;display:grid;place-items:center;font-size:13px;font-weight:1000;color:#563d70;pointer-events:none}.activity{font-family:Georgia,serif;font-size:clamp(25px,4vw,38px);color:#523b70;margin:14px 0}.pill{display:inline-block;border-radius:999px;padding:6px 11px;background:#e9e1ff;color:#59467b;font-size:11px;margin:3px;font-weight:750}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.checkrow{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed #e8dff0}.checkrow input{width:auto;margin-top:4px}.checkrow small{display:block;color:var(--muted);margin-top:3px}
+.daygrid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}.day{border:1px solid #ffe7a4;border-radius:13px;background:#fff2c6;padding:9px 2px;text-align:center;font-size:12px;min-height:48px}.day.done{background:#bff0d6;border-color:#a3e5c4}.day span{display:block;font-size:9px;color:#766f86}
+.hidden{display:none!important}.listitem{padding:13px;border-bottom:1px dashed #e8dff0}.listitem:last-child{border:0}footer{text-align:center;padding:32px 10px;color:#81748e;font-size:12px}
+@media(max-width:540px){header{padding:28px 14px 22px}.panel{padding:16px}.daygrid{gap:4px}.day{padding:7px 1px}.nav{gap:6px}.tab{padding:10px 12px;font-size:12px}}
+
+.vision-hero{background:linear-gradient(120deg,#fff0a8,#ffd4df 52%,#d9ceff);border:3px dashed #fff;border-radius:25px;padding:24px;text-align:center;margin-bottom:18px}
+.vision-hero h2{font-size:clamp(25px,4vw,38px);margin:4px 0;color:#49375f}
+.vision-sub{color:#635575;font-size:15px}
+.vision-form{background:#fff7e8;border:2px solid #ffe2a0;border-radius:20px;padding:18px;margin:16px 0}
+.vision-form input,.vision-form textarea,.vision-form select{width:100%;padding:12px;border:1px solid #e9dced;border-radius:12px;background:#fff;font:inherit;color:var(--ink)}
+.vision-form textarea{min-height:76px;resize:vertical}
+.vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.vision-card{position:relative;min-height:190px;padding:18px;border-radius:20px;border:2px solid #fff;box-shadow:var(--shadow);overflow:hidden}
+.vision-card:nth-child(5n+1){background:#fff0a8}.vision-card:nth-child(5n+2){background:#ffdce6}.vision-card:nth-child(5n+3){background:#dcd3ff}.vision-card:nth-child(5n+4){background:#d5f5e5}.vision-card:nth-child(5n){background:#d9efff}
+.vision-card h3{margin:8px 0;color:#403451;font-size:19px}.vision-card p{margin:7px 0;color:#5d526d;white-space:pre-wrap}.vision-card .dream-tag{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#6c5b79}
+.vision-card button{margin-top:10px;background:#ffffffb8;border:1px solid #ffffff;border-radius:999px;padding:7px 11px;cursor:pointer;color:#49375f}
+.vision-empty{padding:28px;text-align:center;border:2px dashed #e5cde8;border-radius:18px;color:var(--muted);background:#fffafc}
+.vision-count{font-size:13px;color:#6c5b79;margin-top:8px}
+@media(max-width:600px){.vision-form{padding:13px}.vision-grid{grid-template-columns:1fr 1fr}.vision-card{padding:13px;min-height:170px}}
+</style></head>
+<body>
+<header><div class="tag">365 days · unlimited little joys</div><div class="brand">your daily dose of yellow ☀</div><div class="muted">A little joy, every single day.</div></header>
+<div class="wrap">
+<nav class="nav">
+<button class="tab active" data-tab="home">Today</button><button class="tab" data-tab="picker">Pick for me</button><button class="tab" data-tab="library">Activity library</button><button class="tab" data-tab="calendar">365-day checklist</button><button class="tab" data-tab="memories">My memories</button><button class="tab" data-tab="vision">2027 vision board ✨</button>
+</nav>
+<section id="home" class="view">
+<div class="grid">
+<div class="stat"><div class="muted">Days with a little joy</div><div class="big" id="daysCount">0 / 365</div></div>
+<div class="stat"><div class="muted">Activities completed</div><div class="big" id="activityCount">0</div></div>
+<div class="stat"><div class="muted">Ideas in your library</div><div class="big" id="libraryCount">500+</div></div>
+<div class="stat"><div class="muted">Your little streak</div><div class="big" id="streakCount">0 days</div></div>
+</div>
+<div class="panel"><h2>What would make you happy today?</h2><p class="muted">No pressure. Choose what fits the day you have.</p><div class="row"><button class="primary" onclick="showTab('picker')">✨ Pick an activity</button><button class="soft" onclick="showTab('calendar')">☀️ Mark today's joy</button></div></div>
+<div class="panel"><h2>Your year, one day at a time</h2><div class="muted">The goal is at least one activity on 365 different days. More than one activity per day is always welcome.</div><div class="daygrid" id="miniGrid"></div></div>
+</section>
+<section id="picker" class="view hidden">
+<div class="panel"><h2>Pick your little joy ✨</h2><p class="muted">Set your time, energy and budget. Spin again whenever you want another idea.</p>
+<div class="filters">
+<div><label>Time available</label><select id="fTime"><option value="5">5 minutes</option><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option></select></div>
+<div><label>Energy</label><select id="fEnergy"><option value="Any">Any</option><option>Low</option><option>Medium</option><option>High</option></select></div>
+<div><label>Budget</label><select id="fBudget"><option value="Free">Free</option><option value="Under ₹100">Under ₹100</option><option value="Under ₹500">Under ₹500</option><option value="Flexible">Flexible</option></select></div>
+<div><label>Category</label><select id="fCategory"><option value="Any">Any category</option></select></div>
+<div><label>Setting</label><select id="fSetting"><option value="Any">Anywhere</option><option>Indoor / Anywhere</option><option>Outdoor</option></select></div>
+<div><label>Show me</label><select id="fFresh"><option value="new">Not completed yet</option><option value="all">All activities</option><option value="faves">My favourites</option></select></div>
+</div>
+<div class="wheel" style="margin-top:18px"><div class="tag">Your next little adventure</div><div class="wheel-stage"><div class="wheel-pointer"></div><div class="spinner-disc" id="spinnerDisc"></div><div class="spin-center">SPIN!</div></div><div class="activity" id="pickedTitle" aria-live="polite">Ready when you are 🌼</div><div id="pickedMeta" class="muted">Tap the button to find an idea.</div><div class="row" style="max-width:500px;margin:18px auto 0"><button class="primary" id="spinButton" onclick="pick()">🎡 Spin the wheel</button><button class="soft" onclick="completePicked()">✓ I did this</button></div><div class="row" style="max-width:500px;margin:10px auto"><button onclick="toggleFavourite()">♡ Save idea</button><button onclick="addPickedToToday()">＋ Add to today</button></div><button id="soundToggle" class="soft" style="margin-top:8px" onclick="toggleSound()" aria-pressed="true">🔊 Sound on</button><div class="muted" style="margin-top:7px">Little spinning sounds play when you spin. You can switch them off anytime.</div></div>
+</div></section>
+<section id="library" class="view hidden">
+<div class="panel"><h2>Your growing activity universe</h2><p class="muted">Browse ideas or add your own. Your additions stay in this browser until you export or sync them.</p>
+<div class="row"><input id="search" placeholder="Search activities..." oninput="renderLibrary()"><select id="libCategory" onchange="renderLibrary()"><option value="Any">All categories</option></select></div>
+<div class="panel" style="background:#fff6df"><h2 style="font-size:21px">Add a new idea ✿</h2><div class="filters"><div><label>Activity name</label><input id="newTitle" placeholder="e.g. Visit a pottery studio"></div><div><label>Category</label><select id="newCategory"></select></div><div><label>Time (minutes)</label><select id="newMinutes"><option>5</option><option>15</option><option selected>30</option><option>60</option><option>120</option></select></div><div><label>Budget</label><select id="newBudget"><option>Free</option><option>Under ₹100</option><option>Under ₹500</option><option>Flexible</option></select></div><div><label>Energy</label><select id="newEnergy"><option>Low</option><option selected>Medium</option><option>High</option></select></div><div><label>Setting</label><select id="newSetting"><option>Indoor / Anywhere</option><option>Outdoor</option></select></div></div><button class="primary" style="margin-top:12px" onclick="addActivity()">＋ Add to my library</button></div>
+<div id="libraryList"></div></div>
+</section>
+<section id="calendar" class="view hidden">
+<div class="panel"><h2>My 365-day promise ☀️</h2><p class="muted">Check off a day when you do at least one thing for yourself. Multiple activities on the same day still count as one day here, and are all saved separately in your activity log.</p>
+<div class="row"><div><label>Year</label><select id="yearSelect" onchange="renderCalendar()"><option selected>2027</option><option>2028</option></select></div><div><label>Jump to month</label><select id="monthSelect" onchange="renderCalendar()"></select></div></div><div id="calendarGrid" class="daygrid" style="margin-top:14px"></div>
+<div class="row" style="margin-top:14px"><button class="primary" onclick="markToday()">✓ Mark today as a joy day</button><button onclick="exportData()">Export my data</button><button onclick="document.getElementById('importFile').click()">Import backup</button><input id="importFile" type="file" accept="application/json" class="hidden" onchange="importData(event)"></div>
+</div></section>
+<section id="memories" class="view hidden">
+<div class="panel"><h2>My little memories 📖</h2><p class="muted">A record of the things you tried and how they made you feel.</p><div id="memoryList"></div></div>
+</section>
+
+<section id="vision" class="view hidden">
+<div class="vision-hero"><div class="tag">A little wishlist for a big year ✿</div><h2>My 2027 Vision Board</h2><div class="vision-sub">Dream it, wish for it, make space for it. Your year, your way.</div><div class="vision-count">A collection of goals, wishes, places, experiences and little dreams for 2027.</div></div>
+<div class="panel"><h2>What are you dreaming of in 2027? ☀️</h2><p class="muted">Add big dreams and tiny wishes. They don't have to be practical yet — this is your space to imagine.</p>
+<div class="vision-form"><div class="filters">
+<div><label>My goal or dream</label><input id="dreamTitle" maxlength="100" placeholder="e.g. Take a solo trip somewhere new"></div>
+<div><label>Dream category</label><select id="dreamCategory"><option>Travel & experiences</option><option>Career & money</option><option>Yellow Notes & creativity</option><option>Health & wellbeing</option><option>Learning & skills</option><option>Relationships & connection</option><option>Home & lifestyle</option><option>Personal growth</option><option>Just for fun</option></select></div>
+<div><label>Why does this matter to me?</label><textarea id="dreamWhy" placeholder="The feeling, reason or story behind this dream..."></textarea></div>
+<div><label>One tiny first step (optional)</label><input id="dreamStep" maxlength="140" placeholder="Something small I could do to begin"></div>
+<div><label>Dream status</label><select id="dreamStatus"><option>Wishlist</option><option>Planning</option><option>In progress</option><option>Dream come true ✨</option></select></div>
+</div><button class="primary" style="margin-top:12px" onclick="addDream()">＋ Add to my 2027 wishlist</button></div>
+<div class="row"><strong id="dreamCount">0 dreams collected</strong><button class="soft" onclick="exportData()">↓ Back up my year</button></div>
+<div id="visionBoard" class="vision-grid"></div>
+</div>
+</section>
+<footer>Made for little joys, not perfect streaks. Your data stays on your device unless you choose to export it. ✿</footer>
+</div>
+<script>
+let activities=[], state=JSON.parse(localStorage.getItem('yddoy_state')||'{"completedDays":[],"logs":[],"custom":[],"favourites":[],"dreams":[]}'), picked=null;
+state.dreams=state.dreams||[];\nlet soundOn=true, audioCtx=null, tickTimer=null, spinning=false, wheelRotation=0;
+const $=id=>document.getElementById(id);
+const today=()=>new Date().toISOString().slice(0,10);
+function save(){localStorage.setItem('yddoy_state',JSON.stringify(state));refresh()}
+function showTab(name){document.querySelectorAll('.view').forEach(x=>x.classList.add('hidden'));$(name).classList.remove('hidden');document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===name));if(name==='library')renderLibrary();if(name==='calendar')renderCalendar();if(name==='memories')renderMemories();if(name==='vision')renderVision();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+
+function addDream(){
+ const title=$('dreamTitle').value.trim(); if(!title){$('dreamTitle').focus();return}
+ state.dreams=state.dreams||[];
+ state.dreams.unshift({id:Date.now().toString(),title,category:$('dreamCategory').value,why:$('dreamWhy').value.trim(),step:$('dreamStep').value.trim(),status:$('dreamStatus').value,created:new Date().toISOString()});
+ ['dreamTitle','dreamWhy','dreamStep'].forEach(id=>$(id).value='');$('dreamStatus').value='Wishlist';
+ save();renderVision();
+}
+function renderVision(){
+ const dreams=state.dreams||[]; $('dreamCount').textContent=`${dreams.length} ${dreams.length===1?'dream':'dreams'} collected for 2027`;
+ const board=$('visionBoard');
+ if(!dreams.length){board.innerHTML='<div class="vision-empty" style="grid-column:1/-1">🌼 Your 2027 dream board is waiting for its first little wish.<br>Add anything you hope to experience, create, learn or become.</div>';return}
+ board.innerHTML=dreams.map(d=>`<article class="vision-card"><div class="dream-tag">${esc(d.category||'A little dream')}</div><h3>${esc(d.title)}</h3>${d.why?`<p>${esc(d.why)}</p>`:''}${d.step?`<p><strong>First little step:</strong> ${esc(d.step)}</p>`:''}<p><strong>${esc(d.status||'Wishlist')}</strong></p><button onclick="cycleDreamStatus('${d.id}')">Update status</button> <button onclick="deleteDream('${d.id}')">Remove</button></article>`).join('');
+}
+function cycleDreamStatus(id){
+ const d=(state.dreams||[]).find(x=>x.id===id);if(!d)return;
+ const statuses=['Wishlist','Planning','In progress','Dream come true ✨'];d.status=statuses[(statuses.indexOf(d.status)+1)%statuses.length];save();renderVision();
+}
+function deleteDream(id){if(!confirm('Remove this dream from your 2027 vision board?'))return;state.dreams=(state.dreams||[]).filter(x=>x.id!==id);save();renderVision();}
+\nasync function init(){try{activities=await (await fetch('data/activities.json')).json()}catch(e){activities=[]}activities=[...activities,...(state.custom||[])];populateCats();refresh();renderCalendar();renderMini()}
+function populateCats(){let cats=[...new Set(activities.map(a=>a.category))].sort();['fCategory','libCategory','newCategory'].forEach(id=>{let el=$(id);if(!el)return;let first=id==='newCategory'?'': '<option value="Any">Any category</option>';el.innerHTML=first+cats.map(c=>`<option>${esc(c)}</option>`).join('')})}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function doneIds(){return new Set(state.logs.map(x=>x.id))}
+function makeAudio(){if(!audioCtx){const AC=window.AudioContext||window.webkitAudioContext;if(AC)audioCtx=new AC()}if(audioCtx&&audioCtx.state==='suspended')audioCtx.resume();return audioCtx}
+function tone(freq=700,duration=.045,volume=.035){if(!soundOn)return;const ctx=makeAudio();if(!ctx)return;const osc=ctx.createOscillator(),gain=ctx.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(volume,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+duration);osc.connect(gain);gain.connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+duration)}
+function toggleSound(){soundOn=!soundOn;$('soundToggle').textContent=soundOn?'🔊 Sound on':'🔇 Sound off';$('soundToggle').setAttribute('aria-pressed',String(soundOn));if(soundOn)tone(880,.09,.04)}
+function pick(){if(spinning)return;let time=+$('fTime').value, energy=$('fEnergy').value,budget=$('fBudget').value,cat=$('fCategory').value,setting=$('fSetting').value,fresh=$('fFresh').value,done=doneIds();
+let pool=activities.filter(a=>(+a.minutes<=time)&&(energy==='Any'||a.energy===energy)&&(cat==='Any'||a.category===cat)&&(setting==='Any'||a.setting===setting)&&
+(budget==='Flexible'||(budget==='Free'?a.budget==='Free':budget==='Under ₹100'?['Free','Under ₹100'].includes(a.budget):['Free','Under ₹100','Under ₹500'].includes(a.budget)))&&
+(fresh==='all'||(fresh==='new'&&!done.has(a.id))||(fresh==='faves'&&state.favourites.includes(a.id))));
+if(!pool.length){$('pickedTitle').textContent='No exact match found 🌱';$('pickedMeta').textContent='Try a longer time, a different budget or Any energy.';picked=null;return}
+const choice=pool[Math.floor(Math.random()*pool.length)];spinning=true;$('spinButton').disabled=true;$('spinButton').textContent='✨ Spinning…';$('pickedTitle').textContent='Finding your little joy…';$('pickedMeta').textContent='The wheel is choosing something lovely for you';const disc=$('spinnerDisc');wheelRotation+=1800+Math.floor(Math.random()*900);disc.style.transform=`rotate(${wheelRotation}deg)`;makeAudio();let ticks=0;clearInterval(tickTimer);tickTimer=setInterval(()=>{ticks++;tone(520+(ticks%3)*120,.035,.025)},115);
+setTimeout(()=>{clearInterval(tickTimer);picked=choice;$('pickedTitle').textContent=picked.title;$('pickedMeta').innerHTML=`<span class="pill">${esc(picked.category)}</span><span class="pill">${picked.minutes} min</span><span class="pill">${esc(picked.budget)}</span><span class="pill">${esc(picked.energy)} energy</span>`;tone(880,.12,.05);setTimeout(()=>tone(1175,.18,.04),100);spinning=false;$('spinButton').disabled=false;$('spinButton').textContent='🎡 Spin again';},4250)}
+function completePicked(){if(!picked){alert('Spin for an activity first.');return}logActivity(picked)}
+function logActivity(a){let feeling=prompt('How did it make you feel? Joyful / Peaceful / Excited / Connected / Neutral','Joyful');if(feeling===null)return;let note=prompt('Add a tiny memory (optional):','')||'';state.logs.push({id:a.id,title:a.title,category:a.category,date:today(),minutes:a.minutes,feeling,note});if(!state.completedDays.includes(today()))state.completedDays.push(today());save();alert('Saved! Your little joy counts. 🌼')}
+function addPickedToToday(){if(!picked)return alert('Spin first.');logActivity(picked)}
+function toggleFavourite(){if(!picked)return;let i=state.favourites.indexOf(picked.id);if(i<0)state.favourites.push(picked.id);else state.favourites.splice(i,1);save();alert(i<0?'Saved to favourites':'Removed from favourites')}
+function addActivity(){let title=$('newTitle').value.trim();if(!title)return alert('Give your activity a name first.');let a={id:'c'+Date.now(),title,category:$('newCategory').value||'My ideas',minutes:+$('newMinutes').value,budget:$('newBudget').value,energy:$('newEnergy').value,setting:$('newSetting').value};state.custom.push(a);activities.push(a);$('newTitle').value='';populateCats();save();renderLibrary();alert('Added to your personal activity library!')}
+function renderLibrary(){let q=$('search').value.toLowerCase(),cat=$('libCategory').value;let list=activities.filter(a=>(!q||(a.title+' '+a.category).toLowerCase().includes(q))&&(cat==='Any'||a.category===cat));$('libraryCount').textContent=activities.length;$('libraryList').innerHTML=list.slice(0,150).map(a=>`<div class="listitem"><b>${esc(a.title)}</b><div class="muted">${esc(a.category)} · ${a.minutes} min · ${esc(a.budget)} · ${esc(a.energy)} energy</div></div>`).join('')+(list.length>150?`<p class="muted">Showing first 150 of ${list.length} results. Search to narrow the list.</p>`:'')}
+function renderCalendar(){let y=+$('yearSelect').value,m=+$('monthSelect').value||0,months=['January','February','March','April','May','June','July','August','September','October','November','December'];if(!$('monthSelect').options.length)$('monthSelect').innerHTML=months.map((x,i)=>`<option value="${i}">${x}</option>`).join('');m=+$('monthSelect').value;let first=new Date(y,m,1),n=new Date(y,m+1,0).getDate(),offset=first.getDay(),html='';['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(d=>html+=`<div class="day"><b>${d}</b></div>`);for(let i=0;i<offset;i++)html+='<div></div>';for(let d=1;d<=n;d++){let key=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`,done=state.completedDays.includes(key);html+=`<div class="day ${done?'done':''}" onclick="toggleDay('${key}')" title="Tap to mark/unmark">${d}<span>${done?'✓ joy day':'tap to mark'}</span></div>`}$('calendarGrid').innerHTML=html}
+function toggleDay(k){let i=state.completedDays.indexOf(k);if(i<0)state.completedDays.push(k);else state.completedDays.splice(i,1);save();renderCalendar()}
+function markToday(){let y=+$('yearSelect').value;if(y!==new Date().getFullYear())return alert('Choose the current year to mark today.');if(!state.completedDays.includes(today()))state.completedDays.push(today());save();renderCalendar()}
+function renderMini(){let days=[];for(let i=0;i<35;i++){let d=new Date(2027,0,1+i),k=d.toISOString().slice(0,10);days.push(`<div class="day ${state.completedDays.includes(k)?'done':''}">${d.getDate()}<span>${state.completedDays.includes(k)?'✓':''}</span></div>`)}$('miniGrid').innerHTML=days.join('')}
+function renderMemories(){$('memoryList').innerHTML=state.logs.slice().reverse().map(x=>`<div class="listitem"><b>${esc(x.title)}</b><div class="muted">${esc(x.date)} · ${esc(x.category)} · ${x.minutes} min · ${esc(x.feeling)}</div>${x.note?`<div>${esc(x.note)}</div>`:''}</div>`).join('')||'<p class="muted">Your first little memory is waiting to be made.</p>'}
+function refresh(){let days=state.completedDays.length;$('daysCount').textContent=`${days} / 365`;$('activityCount').textContent=state.logs.length;$('libraryCount').textContent=activities.length;$('streakCount').textContent=days+' days';renderMini()}
+function exportData(){let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='your-daily-dose-of-yellow-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!x.logs||!x.completedDays)throw 0;state=x;activities=[...activities,...(state.custom||[])];populateCats();save();renderCalendar();alert('Your backup is restored!')}catch(err){alert('That file does not look like a valid backup.')}};r.readAsText(f)}
+init();
+</script></body></html>
