@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Daily Dose of Yellow</title>
+<style>
+:root{--yellow:#f5ca58;--ink:#493d30;--paper:#fffaf0;--pink:#f5dadd;--line:#eadfc9}
+*{box-sizing:border-box}body{margin:0;background:transparent;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}
+.dose{max-width:520px;margin:auto;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:22px;text-align:center;box-shadow:0 10px 28px #74531b14}
+.kicker{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#9a7840}
+h1{font:500 30px Georgia,serif;color:#a47720;margin:8px 0}
+p{font-size:13px;color:#847665;line-height:1.5}
+.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:left;margin:18px 0}
+label{font-size:11px;color:#847665}select{width:100%;margin-top:5px;border:1px solid var(--line);border-radius:12px;background:white;padding:10px;color:var(--ink);font:inherit}
+.result{background:linear-gradient(135deg,#fff2c8,#fce8e9);border-radius:18px;padding:20px;margin:14px 0;min-height:130px;display:flex;flex-direction:column;justify-content:center}
+.idea{font:500 23px Georgia,serif;line-height:1.25;margin:8px 0}
+.meta{font-size:11px;color:#766b5c}
+button{border:0;border-radius:999px;padding:12px 18px;background:var(--yellow);font-weight:750;color:var(--ink);cursor:pointer}
+.small{font-size:11px;color:#958674;margin-top:14px}
+@media(max-width:400px){.filters{grid-template-columns:1fr}.dose{padding:16px}}
+</style>
+</head>
+<body>
+<div class="dose">
+  <div class="kicker">A little joy, every single day</div>
+  <h1>Your Daily Dose of Yellow ☀</h1>
+  <p>Need a tiny idea to brighten your day? Pick your time, energy and budget.</p>
+  <div class="filters">
+    <label>Time<select id="time"><option value="5">5 minutes</option><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option></select></label>
+    <label>Energy<select id="energy"><option value="Any">Any</option><option>Low</option><option>Medium</option><option>High</option></select></label>
+    <label>Budget<select id="budget"><option>Free</option><option>Under ₹100</option><option>Under ₹500</option><option>Flexible</option></select></label>
+  </div>
+  <div class="result"><div class="kicker">Your little dose</div><div class="idea" id="idea">Ready for a little sunshine?</div><div class="meta" id="meta">Tap below to find an activity.</div></div>
+  <button onclick="pick()">☀ Give me an idea</button>
+  <div class="small">A tiny reminder from Yellow Notes: your joy matters, too.</div>
+</div>
+<script>
+const ideas=[
+["Read one page of a book",5,"Free","Low"],["Write three lines about today",5,"Free","Low"],["Listen to a new song",5,"Free","Low"],["Draw a tiny flower",15,"Free","Low"],["Take five interesting photographs",15,"Free","Medium"],["Make a mini scrapbook page",30,"Free","Medium"],["Learn the chorus of a new song",15,"Free","Medium"],["Dance to three favourite songs",15,"Free","High"],["Paint a postcard",30,"Free","Medium"],["Edit a 30-second vlog",30,"Free","Medium"],["Try a new breakfast recipe",30,"Under ₹100","Medium"],["Make a handmade bookmark",30,"Free","Medium"],["Take a neighbourhood walk",15,"Free","Low"],["Visit a nearby beach",60,"Under ₹100","Medium"],["Go on a solo tea or coffee date",60,"Under ₹100","Medium"],["Make a tiny watercolor flower",30,"Free","Medium"],["Write a letter to your future self",15,"Free","Low"],["Create a playlist for a rainy day",15,"Free","Low"],["Try a beginner dance tutorial",30,"Free","High"],["Make a little picnic at home",60,"Under ₹100","Medium"],["Visit a new bookshop",60,"Under ₹100","Medium"],["Make a photo story with five frames",30,"Free","Medium"],["Watch a short astronomy lesson",15,"Free","Low"],["Bake a small batch of cookies",60,"Under ₹100","Medium"],["Arrange flowers in a jar",15,"Under ₹100","Low"],["Watch the sunset without your phone",15,"Free","Low"],["Make a handmade greeting card",30,"Free","Medium"],["Explore a street you've never walked down",60,"Free","Medium"],["Write a six-word story",5,"Free","Low"],["Create a cosy reading corner",15,"Free","Low"]
+];
+function pick(){
+ const t=+document.getElementById('time').value,e=document.getElementById('energy').value,b=document.getElementById('budget').value;
+ const pool=ideas.filter(x=>x[1]<=t&&(e==="Any"||x[3]===e)&&(b==="Flexible"||(b==="Free"?x[2]==="Free":b==="Under ₹100"?["Free","Under ₹100"].includes(x[2]):["Free","Under ₹100","Under ₹500"].includes(x[2]))));
+ const item=pool[Math.floor(Math.random()*pool.length)];
+ document.getElementById('idea').textContent=item?item[0]:"No match yet — try more time or a different filter.";
+ document.getElementById('meta').textContent=item?`${item[1]} minutes · ${item[2]} · ${item[3]} energy`:"There are more little joys waiting!";
+}
+</script>
+</body></html>
